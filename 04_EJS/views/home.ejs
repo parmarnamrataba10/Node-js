@@ -19,7 +19,10 @@
        
 
               <li><%= s.id %>
-              <%= s.name %></li>
+              <%= s.name %>
+               <a href="/edit/<%=s.id%>">edit</a>
+                <a href="/delete/<%=s.id%>">delete</a>
+                              </li>
       <%}) %>
     </ul>
 
