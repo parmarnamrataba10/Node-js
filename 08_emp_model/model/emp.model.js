@@ -1,38 +1,44 @@
 
+
 import mongoose from "mongoose";
 
 const employeeSchema = mongoose.Schema({
   empName: {
     type: String,
-    require: true,
+    required: true,
     trim: true,
   },
+
   empID: {
     type: String,
-    require: true,
+    required: true,
     unique: true,
   },
+
   email: {
     type: String,
-    require: true,
+    required: true,
     unique: true,
   },
+
   salary: {
     type: Number,
-    require: true,
+    required: true,
   },
+
   designation: {
     type: String,
-    require: true,
+    required: true,
     enum: ["HR", "Manager", "Developer", "Designer", "Employee"],
     default: "Employee",
   },
+
   phoneNumber: {
-    type: Number,
-    require: true,
+    type: String,
+    required: true,
     unique: true,
-    minlength: 10,
   },
+
   isActive: {
     type: Boolean,
     default: true,
